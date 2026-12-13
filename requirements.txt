@@ -1,0 +1,6 @@
+ultralytics
+wandb
+albumentationsx
+seaborn
+pycocotools
+sahi
