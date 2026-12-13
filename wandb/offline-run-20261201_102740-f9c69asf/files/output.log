@@ -1,0 +1,72 @@
+/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/cuda/__init__.py:497: UserWarning: Found GPU0 Tesla V100-SXM2-32GB which is of compute capability (CC) 7.0.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 7.5 which supports hardware CC >=7.5,<8.0
+- 8.0 which supports hardware CC >=8.0,<9.0
+- 8.6 which supports hardware CC >=8.6,<9.0
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 12.0 which supports hardware CC >=12.0,<13.0
+Your installed torch==2.15.0+cu132 does not include kernels for this GPU. Reinstall the same version against a CUDA build that does, e.g.:
+  For CUDA 12.6 use pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cu126
+  _warn_unsupported_code(d, device_cc, code_ccs)
+Ultralytics 8.4.224 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (Tesla V100-SXM2-32GB, 32494MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, augmentations=[{'__version__': '2.6.9', 'transform': {'__class_fullname__': 'RandomResizedCrop', 'p': 0.2, 'area_for_downscale': None, 'bbox_preservation': None, 'interpolation': 1, 'mask_interpolation': 0, 'ratio': [0.9, 1.1], 'sampling_method': 'standard', 'scale': [0.8, 1.0], 'size': [832, 832]}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'Blur', 'p': 0.1, 'blur_range': [3, 7]}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'MotionBlur', 'p': 0.15, 'allow_shifted': True, 'angle_range': [0.0, 360.0], 'blur_range': [3, 7], 'direction_range': [-1.0, 1.0]}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'RandomBrightnessContrast', 'p': 0.2, 'brightness_by_max': True, 'brightness_range': [-0.2, 0.2], 'contrast_range': [-0.2, 0.2], 'ensure_safe_output': False}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'RandomShadow', 'p': 0.2, 'num_shadows_range': [2, 4], 'shadow_dimension': 3, 'shadow_intensity_range': [0.5, 0.5], 'shadow_roi': [0.2, 0.0, 1.0, 1.0]}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'RandomRain', 'p': 0.15, 'blur_value': 3, 'brightness_coefficient': 0.8, 'drop_color': [200, 200, 200], 'drop_length': 35, 'drop_width': 1, 'rain_type': 'default', 'slant_range': [-10.0, 10.0]}}, {'__version__': '2.6.9', 'transform': {'__class_fullname__': 'ToGray', 'p': 0.01, 'method': 'weighted_average', 'num_output_channels': 3}}], auto_augment=randaugment, batch=3, bgr=0.5, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=./configs/constellation.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=40, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=832, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=./pretraining/yolov8x_visdrone.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=yolov8x_constellation_augment_w3-4, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=10, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=./ML3_constellation_project/runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_augment_w3-4, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.2, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+
+                   from  n    params  module                                       arguments
+  0                  -1  1      2320  ultralytics.nn.modules.conv.Conv             [3, 80, 3, 2]
+  1                  -1  1    115520  ultralytics.nn.modules.conv.Conv             [80, 160, 3, 2]
+  2                  -1  3    436800  ultralytics.nn.modules.block.C2f             [160, 160, 3, True]
+  3                  -1  1    461440  ultralytics.nn.modules.conv.Conv             [160, 320, 3, 2]
+  4                  -1  6   3281920  ultralytics.nn.modules.block.C2f             [320, 320, 6, True]
+  5                  -1  1   1844480  ultralytics.nn.modules.conv.Conv             [320, 640, 3, 2]
+  6                  -1  6  13117440  ultralytics.nn.modules.block.C2f             [640, 640, 6, True]
+  7                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+  8                  -1  3   6969600  ultralytics.nn.modules.block.C2f             [640, 640, 3, True]
+  9                  -1  1   1025920  ultralytics.nn.modules.block.SPPF            [640, 640, 5]
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 12                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 15                  -1  3   1948800  ultralytics.nn.modules.block.C2f             [960, 320, 3]
+ 16                  -1  1    922240  ultralytics.nn.modules.conv.Conv             [320, 320, 3, 2]
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 18                  -1  3   7174400  ultralytics.nn.modules.block.C2f             [960, 640, 3]
+ 19                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 21                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 22        [15, 18, 21]  1   8719894  ultralytics.nn.modules.head.Detect           [2, 16, None, [320, 640, 640]]
+Model summary: 209 layers, 68,154,534 parameters, 68,154,518 gradients, 258.1 GFLOPs
+
+Transferred 595/595 items from pretrained weights
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/aw2kc/ML3_constellation_project/training/ultralytics/train_script_augment.py", line 75, in main
+    model.train(
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/model.py", line 901, in train
+    self.trainer.train()
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 264, in train
+    self._do_train()
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 479, in _do_train
+    self._setup_train()
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 358, in _setup_train
+    self.model = self.model.to(memory_format=torch.channels_last)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1392, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/nn/tasks.py", line 314, in _apply
+    super()._apply(fn)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 933, in _apply
+    module._apply(fn)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 966, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1368, in convert
+    return t.to(
+           ^^^^^
+torch.AcceleratorError: CUDA error: no kernel image is available for execution on the device
+Search for `cudaErrorNoKernelImageForDevice' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.

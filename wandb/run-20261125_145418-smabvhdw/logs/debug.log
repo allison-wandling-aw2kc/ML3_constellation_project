@@ -1,0 +1,23 @@
+2026-11-25 14:54:18,928 INFO    MainThread:994057 [wandb_setup.py:_flush():81] Current SDK version is 0.31.2
+2026-11-25 14:54:18,928 INFO    MainThread:994057 [wandb_setup.py:_flush():81] Configure stats pid to 994057
+2026-11-25 14:54:18,928 INFO    MainThread:994057 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-11-25 14:54:18,928 INFO    MainThread:994057 [wandb_init.py:setup_run_log_directory():740] Logging user logs to /sfs/weka/scratch/cdd9zru/wandb/run-20261125_145418-smabvhdw/logs/debug.log
+2026-11-25 14:54:18,929 INFO    MainThread:994057 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to /sfs/weka/scratch/cdd9zru/wandb/run-20261125_145418-smabvhdw/logs/debug-internal.log
+2026-11-25 14:54:18,929 INFO    MainThread:994057 [wandb_init.py:init():784] calling init triggers
+2026-11-25 14:54:18,929 INFO    MainThread:994057 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'EPOCHS': 40, 'BATCH': 3, '_wandb': {}}
+2026-11-25 14:54:18,929 INFO    MainThread:994057 [wandb_init.py:init():832] starting backend
+2026-11-25 14:54:18,929 INFO    MainThread:994057 [wandb_init.py:init():847] sending inform_init request
+2026-11-25 14:54:18,934 INFO    MainThread:994057 [wandb_init.py:init():852] backend started and connected
+2026-11-25 14:54:18,958 INFO    MainThread:994057 [wandb_init.py:init():922] updated telemetry
+2026-11-25 14:54:18,965 INFO    MainThread:994057 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-11-25 14:54:19,286 INFO    MainThread:994057 [wandb_run.py:_console_start():2531] atexit reg
+2026-11-25 14:54:19,286 INFO    MainThread:994057 [wandb_run.py:_redirect():2381] redirect: wrap_raw
+2026-11-25 14:54:19,286 INFO    MainThread:994057 [wandb_run.py:_redirect():2450] Wrapping output streams.
+2026-11-25 14:54:19,286 INFO    MainThread:994057 [wandb_run.py:_redirect():2473] Redirects installed.
+2026-11-25 14:54:19,289 INFO    MainThread:994057 [wandb_init.py:init():1007] run started, returning control to user process
+2026-11-25 14:54:19,775 INFO    MainThread:994057 [wandb_run.py:_finish():2303] finishing run cdd9zru-university-of-virginia/constellation/smabvhdw
+2026-11-25 14:54:19,775 INFO    MainThread:994057 [wandb_run.py:_atexit_cleanup():2498] got exitcode: 1
+2026-11-25 14:54:19,776 INFO    MainThread:994057 [wandb_run.py:_restore():2480] restore
+2026-11-25 14:54:19,776 INFO    MainThread:994057 [wandb_run.py:_restore():2486] restore done
+2026-11-25 14:54:20,350 INFO    MainThread:994057 [wandb_run.py:_footer_sync_info():3955] logging synced files

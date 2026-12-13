@@ -1,0 +1,12 @@
+{"time":"2026-11-07T21:11:34.841077591-05:00","level":"INFO","msg":"wandb-core"}
+{"time":"2026-11-07T21:11:34.841139073-05:00","level":"INFO","msg":"stream: starting","core version":"0.31.0"}
+{"time":"2026-11-07T21:11:34.842616459-05:00","level":"INFO","msg":"stream: created new stream","id":"vk44rhog"}
+{"time":"2026-11-07T21:11:34.842890165-05:00","level":"INFO","msg":"handler: started"}
+{"time":"2026-11-07T21:11:34.843616035-05:00","level":"INFO","msg":"stream: started"}
+{"time":"2026-11-07T21:11:34.843821518-05:00","level":"INFO","msg":"sender: started"}
+{"time":"2026-11-07T21:11:34.843798423-05:00","level":"INFO","msg":"writer: started","stream_id":"vk44rhog"}
+{"time":"2026-11-07T21:11:39.009216708-05:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-11-07T21:11:39.015548808-05:00","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-11-07T21:11:39.015582066-05:00","level":"INFO","msg":"handler: closed"}
+{"time":"2026-11-07T21:11:39.016192642-05:00","level":"INFO","msg":"sender: closed"}
+{"time":"2026-11-07T21:11:39.016210147-05:00","level":"INFO","msg":"stream: all finished"}

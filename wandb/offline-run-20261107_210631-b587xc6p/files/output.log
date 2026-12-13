@@ -1,0 +1,97 @@
+/home/aw2kc/.local/lib/python3.13/site-packages/torch/cuda/__init__.py:1264: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+Ultralytics 8.4.207 🚀 Python-3.13.12 torch-2.15.0+cu132 CPU (Intel Xeon Gold 6248 CPU @ 2.50GHz)
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters/ML3/constellation-dataset/runs/yolov8x_constellation_aug/weights'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters/ML3/constellation-dataset/runs/yolov8x_constellation_aug'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters/ML3/constellation-dataset/runs'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters/ML3/constellation-dataset'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters/ML3'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents/uva_masters'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling/Documents'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/alliewandling'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/aw2kc/ML3_constellation_project/training/ultralytics/train_script.py", line 31, in <module>
+    results = model.train(data=model_to_train['dataset'],
+                          epochs=model_to_train['epochs'],
+    ...<5 lines>...
+                          pretrained=(model_to_train['pretrained'] if 'pretrained' in model_to_train else True),
+                          cache=True, name = model_to_train['run_name'], device=DEVICE)
+  File "/home/aw2kc/.local/lib/python3.13/site-packages/ultralytics/engine/model.py", line 891, in train
+    self.trainer = (trainer or self._smart_load("trainer"))(overrides=args, _callbacks=self.callbacks)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.local/lib/python3.13/site-packages/ultralytics/models/yolo/detect/train.py", line 60, in __init__
+    super().__init__(cfg, overrides, _callbacks)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.local/lib/python3.13/site-packages/ultralytics/engine/trainer.py", line 166, in __init__
+    self.wdir.mkdir(parents=True, exist_ok=True)  # make dir
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 726, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 726, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 726, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 5 more times]
+  File "/apps/software/standard/core/jupyterlab/4.5.6-py3.13/lib/python3.13/pathlib/_local.py", line 722, in mkdir
+    os.mkdir(self, mode)
+    ~~~~~~~~^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system: '/Users'

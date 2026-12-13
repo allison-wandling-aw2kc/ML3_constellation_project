@@ -1,0 +1,19 @@
+2026-11-08 14:47:33,188 INFO    MainThread:198508 [wandb_setup.py:_flush():81] Current SDK version is 0.31.0
+2026-11-08 14:47:33,188 INFO    MainThread:198508 [wandb_setup.py:_flush():81] Configure stats pid to 198508
+2026-11-08 14:47:33,189 INFO    MainThread:198508 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-11-08 14:47:33,189 INFO    MainThread:198508 [wandb_init.py:setup_run_log_directory():740] Logging user logs to /sfs/weka/scratch/aw2kc/ML3_constellation_project/wandb/offline-run-20261108_144733-yq6luo86/logs/debug.log
+2026-11-08 14:47:33,192 INFO    MainThread:198508 [wandb_init.py:setup_run_log_directory():741] Logging internal logs to /sfs/weka/scratch/aw2kc/ML3_constellation_project/wandb/offline-run-20261108_144733-yq6luo86/logs/debug-internal.log
+2026-11-08 14:47:33,193 INFO    MainThread:198508 [wandb_init.py:init():784] calling init triggers
+2026-11-08 14:47:33,193 INFO    MainThread:198508 [wandb_init.py:init():789] wandb.init called with sweep_config: {}
+config: {'EPOCHS': 3, 'BATCH': 3, '_wandb': {}}
+2026-11-08 14:47:33,193 INFO    MainThread:198508 [wandb_init.py:init():832] starting backend
+2026-11-08 14:47:33,400 INFO    MainThread:198508 [wandb_init.py:init():847] sending inform_init request
+2026-11-08 14:47:33,413 INFO    MainThread:198508 [wandb_init.py:init():852] backend started and connected
+2026-11-08 14:47:33,699 INFO    MainThread:198508 [wandb_init.py:init():922] updated telemetry
+2026-11-08 14:47:33,715 INFO    MainThread:198508 [wandb_init.py:init():940] communicating run to backend with 90.0 second timeout
+2026-11-08 14:47:33,718 INFO    MainThread:198508 [wandb_init.py:init():977] starting run threads in backend
+2026-11-08 14:47:33,968 INFO    MainThread:198508 [wandb_run.py:_console_start():2528] atexit reg
+2026-11-08 14:47:33,968 INFO    MainThread:198508 [wandb_run.py:_redirect():2378] redirect: wrap_raw
+2026-11-08 14:47:33,969 INFO    MainThread:198508 [wandb_run.py:_redirect():2447] Wrapping output streams.
+2026-11-08 14:47:33,969 INFO    MainThread:198508 [wandb_run.py:_redirect():2470] Redirects installed.
+2026-11-08 14:47:34,173 INFO    MainThread:198508 [wandb_init.py:init():1015] run started, returning control to user process

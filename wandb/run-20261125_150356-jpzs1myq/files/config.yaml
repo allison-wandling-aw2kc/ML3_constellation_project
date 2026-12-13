@@ -1,0 +1,45 @@
+_wandb:
+    value:
+        cli_version: 0.31.2
+        e:
+            01a2144e-c4d3-7756-b9c9-e84a98e21dd3:
+                codePath: training/ultralytics/train_script.py
+                codePathLocal: training/ultralytics/train_script.py
+                cpu:
+                    model: Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz
+                cpu_count: 40
+                cpu_count_logical: 40
+                disk:
+                    /:
+                        total: "999480737792"
+                        used: "377796169728"
+                email: cdd9zru@virginia.edu
+                executable: /sfs/weka/scratch/cdd9zru/.venv/bin/python
+                host: udc-ba38-32c0
+                memory:
+                    total: "404124725248"
+                os: Linux-4.18.0-553.124.1.el8_10.x86_64-x86_64-with-glibc2.28
+                program: /sfs/weka/scratch/cdd9zru/training/ultralytics/train_script.py
+                python: CPython 3.14.9
+                root: /sfs/weka/scratch/cdd9zru
+                startedAt: "2026-11-25T20:03:56.228324Z"
+                writerId: 01a2144e-c4d3-7756-b9c9-e84a98e21dd3
+        m: []
+        python_version: 3.14.9
+        t:
+            "1":
+                - 1
+            "2":
+                - 1
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.14.9
+            "5": 0.31.2
+            "12": 0.31.2
+            "13": linux-x86_64
+BATCH:
+    value: 3
+EPOCHS:
+    value: 40

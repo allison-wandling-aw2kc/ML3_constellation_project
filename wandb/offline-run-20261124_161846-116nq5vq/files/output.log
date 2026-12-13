@@ -1,0 +1,29 @@
+Ultralytics 8.4.218 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (NVIDIA B200, 182624MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=3, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=40, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.25, hsv_s=0.5, hsv_v=0.75, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=/sfs/weka/scratch/aw2kc/ML3_constellation_project/pretraining/yolov8x_visdrone.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=yolov8x_visdrone_augmented, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=10, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=./ML3_constellation_project/runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_visdrone_augmented, save_frames=False, save_json=False, save_period=1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+Traceback (most recent call last):
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 883, in get_dataset
+    data = check_det_dataset(self.args.data, split=self.args.split)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/data/utils.py", line 827, in check_det_dataset
+    raise FileNotFoundError(m)
+FileNotFoundError: Dataset '/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation.yaml' images not found, missing path '/sfs/weka/scratch/aw2kc/ML3_constellation_project/images/val_split'
+Note dataset download directory is '/sfs/gpfs/tardis/home/aw2kc/ML3_constellation_project/training/ultralytics/datasets'. You can update this in '/home/aw2kc/.config/Ultralytics/settings.json'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/aw2kc/ML3_constellation_project/training/ultralytics/train_script.py", line 31, in <module>
+    results = model.train(data=model_to_train['dataset'],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/model.py", line 891, in train
+    self.trainer = (trainer or self._smart_load("trainer"))(overrides=args, _callbacks=self.callbacks)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/models/yolo/detect/train.py", line 60, in __init__
+    super().__init__(cfg, overrides, _callbacks)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 204, in __init__
+    self.data = self.get_dataset()
+                ^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 887, in get_dataset
+    raise RuntimeError(emojis(f"Dataset '{clean_url(self.args.data)}' error ❌ {e}")) from e
+RuntimeError: Dataset '/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation.yaml' error ❌ Dataset '/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation.yaml' images not found, missing path '/sfs/weka/scratch/aw2kc/ML3_constellation_project/images/val_split'
+Note dataset download directory is '/sfs/gpfs/tardis/home/aw2kc/ML3_constellation_project/training/ultralytics/datasets'. You can update this in '/home/aw2kc/.config/Ultralytics/settings.json'

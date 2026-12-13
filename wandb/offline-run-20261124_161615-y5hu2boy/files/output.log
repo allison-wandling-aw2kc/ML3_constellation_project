@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/sfs/weka/scratch/aw2kc/ML3_constellation_project/training/ultralytics/train_script.py", line 31, in <module>
+    results = model.train(data=model_to_train['dataset'],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/model.py", line 891, in train
+    self.trainer = (trainer or self._smart_load("trainer"))(overrides=args, _callbacks=self.callbacks)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/models/yolo/detect/train.py", line 60, in __init__
+    super().__init__(cfg, overrides, _callbacks)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/engine/trainer.py", line 143, in __init__
+    self.args = get_cfg(cfg, overrides)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/cfg/__init__.py", line 393, in get_cfg
+    check_cfg(cfg)
+  File "/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/ultralytics/cfg/__init__.py", line 493, in check_cfg
+    raise ValueError(f"'{k}={v}' is an invalid value. Valid '{k}' values are between 0.0 and 1.0.")
+ValueError: 'hsv_v=-0.5' is an invalid value. Valid 'hsv_v' values are between 0.0 and 1.0.

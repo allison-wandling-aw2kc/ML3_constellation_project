@@ -1,0 +1,80 @@
+Ultralytics 8.4.216 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (NVIDIA RTX A6000, 48541MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=3, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=./configs/constellation.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=3, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=./pretraining/yolov8x_visdrone.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=yolov8x_constellation_three_epochs-2, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=0, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=./ML3_constellation_project/runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2, save_frames=False, save_json=False, save_period=1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+
+                   from  n    params  module                                       arguments
+  0                  -1  1      2320  ultralytics.nn.modules.conv.Conv             [3, 80, 3, 2]
+  1                  -1  1    115520  ultralytics.nn.modules.conv.Conv             [80, 160, 3, 2]
+  2                  -1  3    436800  ultralytics.nn.modules.block.C2f             [160, 160, 3, True]
+  3                  -1  1    461440  ultralytics.nn.modules.conv.Conv             [160, 320, 3, 2]
+  4                  -1  6   3281920  ultralytics.nn.modules.block.C2f             [320, 320, 6, True]
+  5                  -1  1   1844480  ultralytics.nn.modules.conv.Conv             [320, 640, 3, 2]
+  6                  -1  6  13117440  ultralytics.nn.modules.block.C2f             [640, 640, 6, True]
+  7                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+  8                  -1  3   6969600  ultralytics.nn.modules.block.C2f             [640, 640, 3, True]
+  9                  -1  1   1025920  ultralytics.nn.modules.block.SPPF            [640, 640, 5]
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 12                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 15                  -1  3   1948800  ultralytics.nn.modules.block.C2f             [960, 320, 3]
+ 16                  -1  1    922240  ultralytics.nn.modules.conv.Conv             [320, 320, 3, 2]
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 18                  -1  3   7174400  ultralytics.nn.modules.block.C2f             [960, 640, 3]
+ 19                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 21                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 22        [15, 18, 21]  1   8719894  ultralytics.nn.modules.head.Detect           [2, 16, None, [320, 640, 640]]
+Model summary: 209 layers, 68,154,534 parameters, 68,154,518 gradients, 258.1 GFLOPs
+
+Transferred 595/595 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 397.4±62.4 MB/s, size: 238.6 KB)
+[K[34m[1mtrain: [0mScanning /sfs/weka/scratch/cdd9zru/configs/constellation_dataset/labels/train.cache... 10230 images, 115 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 10230/10230 1.0Git/s 0.0s
+[34m[1mtrain: [0m/sfs/weka/scratch/cdd9zru/configs/constellation_dataset/images/train/147.jpg: 1 duplicate labels removed
+[34m[1mtrain: [0m/sfs/weka/scratch/cdd9zru/configs/constellation_dataset/images/train/8320.jpg: 2 duplicate labels removed
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 363.4±78.0 MB/s, size: 247.2 KB)
+[K[34m[1mval: [0mScanning /sfs/weka/scratch/cdd9zru/configs/constellation_dataset/labels/val_split.cache... 1542 images, 40 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 1542/1542 323.4Mit/s 0.0s
+/home/cdd9zru/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 16 worker processes in total. Our suggested max number of worker in current system is 8, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically...
+[34m[1moptimizer:[0m AdamW(lr=0.001667, momentum=0.9) with parameter groups 97 weight(decay=0.0), 104 weight(decay=0.0004921875), 103 bias(decay=0.0)
+Plotting labels to /sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2/labels.jpg...
+Using 10230 train, 1542 val images for fraction=1.0 at imgsz=640
+Using 8 dataloader workers
+Logging results to [1m/sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2[0m
+Starting training for 3 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K        1/3       3.4G      1.027     0.5583     0.9421         12        640: 100% ━━━━━━━━━━━━ 3410/3410 12.2it/s 4:390.2ss
+/home/cdd9zru/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 16 worker processes in total. Our suggested max number of worker in current system is 8, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 257/257 15.2it/s 16.9s0.1s
+                   all       1542      13704      0.915      0.903      0.919      0.646
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K        2/3      3.88G     0.9769     0.4937     0.9229          8        640: 100% ━━━━━━━━━━━━ 3410/3410 12.5it/s 4:330.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 257/257 16.4it/s 15.7s0.1s
+                   all       1542      13704      0.925      0.882      0.927      0.652
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K        3/3      3.88G     0.9376     0.4625     0.9074         14        640: 100% ━━━━━━━━━━━━ 3410/3410 12.6it/s 4:310.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 257/257 16.5it/s 15.5s0.1s
+                   all       1542      13704      0.908      0.885      0.926      0.658
+
+3 epochs completed in 0.244 hours.
+Optimizer stripped from /sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2/weights/last.pt, 136.7MB
+Optimizer stripped from /sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2/weights/best.pt, 136.7MB
+
+Validating /sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2/weights/best.pt...
+Ultralytics 8.4.216 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (NVIDIA RTX A6000, 48541MiB)
+Model summary (fused): 112 layers, 68,125,494 parameters, 0 gradients, 257.4 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 257/257 15.8it/s 16.3s0.1s
+                   all       1542      13704      0.908      0.885      0.926      0.654
+               vehicle       1496       6050      0.984      0.943       0.98      0.783
+            pedestrian       1365       7654      0.833      0.828      0.873      0.525
+Speed: 0.2ms preprocess, 6.5ms inference, 0.0ms loss, 1.0ms postprocess per image
+Results saved to [1m/sfs/gpfs/tardis/home/cdd9zru/ds6050/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_three_epochs-2[0m

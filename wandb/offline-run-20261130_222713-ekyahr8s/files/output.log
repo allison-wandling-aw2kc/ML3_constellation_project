@@ -1,0 +1,128 @@
+Ultralytics 8.4.224 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (NVIDIA A100-SXM4-80GB, 81153MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, augmentations=[{'__version__': '2.0.8', 'transform': {'__class_fullname__': 'Blur', 'p': 0.1, 'blur_limit': (3, 9)}}, {'__version__': '2.0.8', 'transform': {'__class_fullname__': 'MotionBlur', 'p': 0.15, 'allow_shifted': True, 'angle_range': (0.0, 360.0), 'blur_limit': (3, 11), 'direction_range': (-1.0, 1.0)}}, {'__version__': '2.0.8', 'transform': {'__class_fullname__': 'RandomBrightnessContrast', 'p': 0.2, 'brightness_by_max': True, 'brightness_limit': (-0.3, 0.3), 'contrast_limit': (-0.2, 0.2), 'ensure_safe_range': False}}, {'__version__': '2.0.8', 'transform': {'__class_fullname__': 'RandomShadow', 'p': 0.2, 'num_shadows_limit': (1, 2), 'shadow_dimension': 3, 'shadow_intensity_range': (0.5, 0.5), 'shadow_roi': (0.2, 0.0, 1.0, 1.0)}}, {'__version__': '2.0.8', 'transform': {'__class_fullname__': 'RandomRain', 'p': 0.15, 'blur_value': 3, 'brightness_coefficient': 0.8, 'drop_color': (200, 200, 200), 'drop_length': 35, 'drop_width': 1, 'rain_type': 'default', 'slant_range': (-10.0, 10.0)}}, {'__version__': '2.0.8', 'transform': {'__class_fullname__': 'ToGray', 'p': 0.01, 'method': 'weighted_average', 'num_output_channels': 3}}], auto_augment=randaugment, batch=3, bgr=0.5, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=./configs/constellation.yaml, degrees=0.0, deterministic=True, device=0, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=40, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=832, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=./pretraining/yolov8x_visdrone.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=yolov8x_constellation_baseline_w1-2, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=10, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=./ML3_constellation_project/runs, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, tile_overlap=0.2, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=8, workspace=None
+
+                   from  n    params  module                                       arguments
+  0                  -1  1      2320  ultralytics.nn.modules.conv.Conv             [3, 80, 3, 2]
+  1                  -1  1    115520  ultralytics.nn.modules.conv.Conv             [80, 160, 3, 2]
+  2                  -1  3    436800  ultralytics.nn.modules.block.C2f             [160, 160, 3, True]
+  3                  -1  1    461440  ultralytics.nn.modules.conv.Conv             [160, 320, 3, 2]
+  4                  -1  6   3281920  ultralytics.nn.modules.block.C2f             [320, 320, 6, True]
+  5                  -1  1   1844480  ultralytics.nn.modules.conv.Conv             [320, 640, 3, 2]
+  6                  -1  6  13117440  ultralytics.nn.modules.block.C2f             [640, 640, 6, True]
+  7                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+  8                  -1  3   6969600  ultralytics.nn.modules.block.C2f             [640, 640, 3, True]
+  9                  -1  1   1025920  ultralytics.nn.modules.block.SPPF            [640, 640, 5]
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 12                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 15                  -1  3   1948800  ultralytics.nn.modules.block.C2f             [960, 320, 3]
+ 16                  -1  1    922240  ultralytics.nn.modules.conv.Conv             [320, 320, 3, 2]
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 18                  -1  3   7174400  ultralytics.nn.modules.block.C2f             [960, 640, 3]
+ 19                  -1  1   3687680  ultralytics.nn.modules.conv.Conv             [640, 640, 3, 2]
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]
+ 21                  -1  3   7379200  ultralytics.nn.modules.block.C2f             [1280, 640, 3]
+ 22        [15, 18, 21]  1   8719894  ultralytics.nn.modules.head.Detect           [2, 16, None, [320, 640, 640]]
+Model summary: 209 layers, 68,154,534 parameters, 68,154,518 gradients, 258.1 GFLOPs
+
+Transferred 595/595 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 308.8±171.9 MB/s, size: 227.8 KB)
+[K[34m[1mtrain: [0mScanning /sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/label…[0m: 100% ━━━━━━━━━━━━ 8696/8696 2.6Kit/s 3.3s
+[34m[1mtrain: [0m/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/images/train_split_cleaned/147.jpg: 1 duplicate labels removed
+[34m[1mtrain: [0m/sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/images/train_split_cleaned/8320.jpg: 2 duplicate labels removed
+[34m[1mtrain: [0mNew cache created: /sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/labels/train_split_cleaned.cache
+[34m[1malbumentations: [0mBlur(p=0.1, blur_limit=(3, 9)), MotionBlur(p=0.15, allow_shifted=True, angle_range=(0.0, 360.0), blur_limit=(3, 11), direction_range=(-1.0, 1.0)), RandomBrightnessContrast(p=0.2, brightness_by_max=True, brightness_limit=(-0.3, 0.3), contrast_limit=(-0.2, 0.2), ensure_safe_range=False), RandomShadow(p=0.2, num_shadows_limit=(1, 2), shadow_dimension=3, shadow_intensity_range=(0.5, 0.5), shadow_roi=(0.2, 0.0, 1.0, 1.0)), RandomRain(p=0.15, blur_value=3, brightness_coefficient=0.8, drop_color=(200, 200, 200), drop_length=35, drop_width=1, rain_type='default', slant_range=(-10.0, 10.0)), ToGray(p=0.01, method='weighted_average', num_output_channels=3)
+/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 167.2±75.1 MB/s, size: 238.5 KB)
+[K[34m[1mval: [0mScanning /sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/labels/…[0m: 100% ━━━━━━━━━━━━ 1534/1534 3.1Kit/s 0.5s
+[34m[1mval: [0mNew cache created: /sfs/weka/scratch/aw2kc/ML3_constellation_project/configs/constellation_dataset_clean/labels/val_split_cleaned.cache
+/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 16 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically...
+[34m[1moptimizer:[0m AdamW(lr=0.001667, momentum=0.9) with parameter groups 97 weight(decay=0.0), 104 weight(decay=0.0004921875), 103 bias(decay=0.0)
+Plotting labels to /sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2/labels.jpg...
+Using 8696 train, 1534 val images for fraction=1.0 at imgsz=832
+Using 8 dataloader workers
+Logging results to [1m/sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2[0m
+Starting training for 40 epochs...
+/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 8 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       1/40      4.61G      1.075     0.6345       1.03         22        832: 100% ━━━━━━━━━━━━ 2899/2899 16.2it/s 2:590.1ss
+/home/aw2kc/.conda/envs/yolo/lib/python3.12/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 16 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 16.5it/s 15.5s0.1s
+                   all       1534       9618      0.953      0.949      0.969       0.77
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       2/40      5.42G      1.044     0.5772      1.009          1        832: 100% ━━━━━━━━━━━━ 2899/2899 16.4it/s 2:560.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.5it/s 14.6s0.1s
+                   all       1534       9618      0.951      0.939      0.964      0.759
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       3/40      5.42G      1.054     0.5814       1.01         20        832: 100% ━━━━━━━━━━━━ 2899/2899 16.5it/s 2:550.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.5s0.1s
+                   all       1534       9618      0.957      0.935      0.961      0.748
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       4/40      5.43G      1.045     0.5752      1.009          6        832: 100% ━━━━━━━━━━━━ 2899/2899 16.4it/s 2:570.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.5it/s 14.7s0.1s
+                   all       1534       9618       0.94       0.94      0.962      0.742
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       5/40      5.43G      1.037     0.5582      1.003         31        832: 100% ━━━━━━━━━━━━ 2899/2899 16.3it/s 2:580.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.5s0.1s
+                   all       1534       9618      0.949      0.935      0.962      0.747
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       6/40      5.43G      1.027     0.5501      1.001         19        832: 100% ━━━━━━━━━━━━ 2899/2899 16.4it/s 2:570.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.5it/s 14.6s0.1s
+                   all       1534       9618      0.954       0.93      0.961      0.743
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       7/40      5.43G      1.019     0.5388     0.9975         17        832: 100% ━━━━━━━━━━━━ 2899/2899 16.4it/s 2:570.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.6s0.1s
+                   all       1534       9618       0.95      0.935      0.962      0.747
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       8/40      5.43G      1.005      0.532     0.9897         22        832: 100% ━━━━━━━━━━━━ 2899/2899 16.5it/s 2:560.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.5s0.1s
+                   all       1534       9618      0.944      0.943      0.961      0.747
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K       9/40      5.43G       1.01     0.5275      0.992         11        832: 100% ━━━━━━━━━━━━ 2899/2899 16.4it/s 2:570.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.4it/s 14.7s0.1s
+                   all       1534       9618      0.954      0.936      0.964       0.75
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K      10/40      5.43G     0.9959     0.5182     0.9868          6        832: 100% ━━━━━━━━━━━━ 2899/2899 16.5it/s 2:560.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.5s0.1s
+                   all       1534       9618      0.949      0.939      0.964      0.745
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K      11/40      5.43G     0.9923     0.5174     0.9851         19        832: 100% ━━━━━━━━━━━━ 2899/2899 16.5it/s 2:560.1ss
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.6it/s 14.5s0.1s
+                   all       1534       9618      0.937      0.944      0.963      0.752
+[34m[1mEarlyStopping: [0mTraining stopped early as no improvement observed in last 10 epochs. Best results observed at epoch 1, best model saved as best.pt.
+To update EarlyStopping(patience=10) pass a new patience value, i.e. `patience=300` or use `patience=0` to disable EarlyStopping.
+
+11 epochs completed in 0.588 hours.
+Optimizer stripped from /sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2/weights/last.pt, 136.8MB
+Optimizer stripped from /sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2/weights/best.pt, 136.8MB
+
+Validating /sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2/weights/best.pt...
+Ultralytics 8.4.224 🚀 Python-3.12.16 torch-2.15.0+cu132 CUDA:0 (NVIDIA A100-SXM4-80GB, 81153MiB)
+Model summary (fused): 112 layers, 68,125,494 parameters, 0 gradients, 257.4 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 256/256 17.8it/s 14.4s0.1s
+                   all       1534       9618      0.953      0.948      0.969       0.77
+               vehicle       1346       3814      0.962      0.987      0.988      0.896
+            pedestrian       1406       5804      0.944       0.91      0.951      0.644
+Speed: 0.2ms preprocess, 6.2ms inference, 0.0ms loss, 0.9ms postprocess per image
+Results saved to [1m/sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_baseline_w1-2[0m
