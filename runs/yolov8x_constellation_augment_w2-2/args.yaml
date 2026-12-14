@@ -1,0 +1,206 @@
+task: detect
+mode: train
+model: ./pretraining/yolov8x_visdrone.pt
+data: ./configs/constellation.yaml
+epochs: 40
+time: null
+patience: 10
+batch: 3
+imgsz: 832
+save: true
+save_period: -1
+cache: false
+device: "0"
+workers: 8
+project: ./ML3_constellation_project/runs
+name: yolov8x_constellation_augment_w2-2
+exist_ok: false
+pretrained: true
+cls_remap: true
+optimizer: auto
+verbose: true
+seed: 0
+deterministic: true
+single_cls: false
+rect: false
+cos_lr: false
+close_mosaic: 10
+resume: false
+amp: true
+fraction: 1.0
+profile: false
+freeze: null
+multi_scale: 0.0
+compile: false
+channels_last: null
+overlap_mask: true
+mask_ratio: 4
+dropout: 0.0
+val: true
+split: val
+save_json: false
+conf: null
+iou: null
+max_det: 300
+quantize: null
+dnn: false
+plots: true
+nms: null
+tile: false
+tile_overlap: 0.2
+source: null
+vid_stride: 1
+stream_buffer: false
+visualize: false
+augment: false
+agnostic_nms: false
+classes: null
+retina_masks: false
+embed: null
+show: false
+save_frames: false
+save_txt: false
+save_conf: false
+save_crop: false
+show_labels: true
+show_conf: true
+show_boxes: true
+line_width: null
+format: torchscript
+optimize: false
+dynamic: false
+simplify: true
+opset: null
+workspace: null
+lr0: 0.01
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.1
+distill_model: null
+dis: 6.0
+box: 7.5
+cls: 0.5
+cls_pw: 0.0
+dfl: 1.5
+pose: 12.0
+kobj: 1.0
+rle: 1.0
+angle: 1.0
+dlog: 1.0
+dgrad: 0.5
+dlam: 1.0
+nbs: 64
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+translate: 0.1
+scale: 0.2
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.5
+bgr: 0.0
+mosaic: 1.0
+mixup: 0.0
+cutmix: 0.0
+copy_paste: 0.0
+copy_paste_mode: flip
+auto_augment: randaugment
+erasing: 0.4
+cfg: null
+tracker: tracktrack.yaml
+augmentations:
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: RandomResizedCrop
+    p: 0.2
+    area_for_downscale: null
+    bbox_preservation: null
+    interpolation: 1
+    mask_interpolation: 0
+    ratio:
+    - 0.9
+    - 1.1
+    sampling_method: standard
+    scale:
+    - 0.8
+    - 1.0
+    size:
+    - 832
+    - 832
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: Blur
+    p: 0.1
+    blur_range:
+    - 3
+    - 7
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: MotionBlur
+    p: 0.15
+    allow_shifted: true
+    angle_range:
+    - 0.0
+    - 360.0
+    blur_range:
+    - 3
+    - 7
+    direction_range:
+    - -1.0
+    - 1.0
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: RandomBrightnessContrast
+    p: 0.2
+    brightness_by_max: true
+    brightness_range:
+    - -0.2
+    - 0.2
+    contrast_range:
+    - -0.2
+    - 0.2
+    ensure_safe_output: false
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: RandomShadow
+    p: 0.2
+    num_shadows_range:
+    - 2
+    - 4
+    shadow_dimension: 3
+    shadow_intensity_range:
+    - 0.5
+    - 0.5
+    shadow_roi:
+    - 0.2
+    - 0.0
+    - 1.0
+    - 1.0
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: RandomRain
+    p: 0.15
+    blur_value: 3
+    brightness_coefficient: 0.8
+    drop_color:
+    - 200
+    - 200
+    - 200
+    drop_length: 35
+    drop_width: 1
+    rain_type: default
+    slant_range:
+    - -10.0
+    - 10.0
+- __version__: "2.6.9"
+  transform:
+    __class_fullname__: ToGray
+    p: 0.01
+    method: weighted_average
+    num_output_channels: 3
+save_dir: /sfs/weka/scratch/aw2kc/ML3_constellation_project/runs/detect/ML3_constellation_project/runs/yolov8x_constellation_augment_w2-2
