@@ -6,7 +6,10 @@ The data used for model training, validation, and testing is located in the conf
 
 The model pipeline goes through training, validation, and then testing. The models are trained with the training/ultralytics/train_script.py. This produces the best weights and parameters for the model over multiple epochs of training. These runs are saved in the runs folder. Then the model is evaluated with the evaluation/full_sahi_eval.py script. This produces results in the full_sahi_evaluation folder. 
 
-After this the model is then tested on the specialized weather conditions located in the configs/scenarios_data. 
+After this the model is then tested on the specialized weather conditions located in the configs/scenarios_data. The evaluation/full_sahi_eval.py script was used with the scenarios_data path specified. This produced results in the full_sahi_evaluation folder. 
+
+For the models that we trained and evaluated the training/ultralytics folder contains a train_script.py and train_script_augmented.py. The train_script.py was used for the baseline model, while the train_script_augmented.py was used for the augmented_w2-2 model. The best.pt files could not be uploaded to GitHub due to file size restrictions. In order to recreate these files locally, run each version of the file before the evaulation files. 
+
 
 ## Repository layout
 
@@ -83,6 +86,8 @@ python training/ultralytics/train_script.py
 ```
 
 YOLO training requires PyTorch and Ultralytics. The script also uses Weights & Biases (`wandb`) for experiment logging. See `runs/yolov8x_constellation_augment_w2-2/args.yaml` for a recorded training configuration.
+
+After the training file is finished, it uploads files to the runs folder. The best.pt file is used later in the evaluation pipeline when comparing the different models. 
 
 ## Evaluation
 
